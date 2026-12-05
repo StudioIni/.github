@@ -20,6 +20,7 @@ Every application template ships with **1-command Docker startup**, centralized 
 | --- | --- | --- | --- |
 | **Showcase & Tutorial PDF Kit** | `SHOWCASE-GUIDE.md`, official StudioIni logos (`studioini-light.png`, `studioini-dark.png`), Playwright capture & PDF generator templates | Generate **Mode A** (Panduan Lengkap + Callout Tombol `1/2/3`, scroll & modal continuations) or **Mode B** (Visual Showcase Ringkas — Desktop Landscape 1-Up & Mobile Landscape 2-Up) | [`StudioIni/studioini-showcase-kit`](https://github.com/StudioIni/studioini-showcase-kit) *(Private)* |
 | **Client Proposal Generator** | `PROPOSAL-GUIDE.md`, official `proposal/TEMPLATE_PROPOSAL.docx` | Paste any new client's requirements and let AI generate a fully styled **StudioIni Proposal Penawaran** (`.docx` & `.pdf`) preserving all headers, footers, branding, and 10 structured tables | [`StudioIni/studioini-showcase-kit`](https://github.com/StudioIni/studioini-showcase-kit) *(Private)* |
+| **2D Animation Video Kit** | `STUDIO_INI_CONTEXT.md`, official transparent `studio_ini_logo.png`, rigged 2D mascot (12 expressions + real-time lip-sync), 14 procedural SFX, animated UI engine, auto thumbnail & caption generator | Give an AI agent a script + voiceover MP3 to generate a ready-to-post `720x1280` 2D explainer video (`.mp4`), matching StudioIni cover thumbnail (`_thumbnail.png`), and social caption (`_caption.txt`) | [`StudioIni/studioini-animation-kit`](https://github.com/StudioIni/studioini-animation-kit) *(Private)* |
 
 ---
 
